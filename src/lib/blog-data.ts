@@ -583,6 +583,57 @@ export const POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "are-diy-windshield-repair-kits-worth-it",
+    title: "Are DIY Windshield Repair Kits Worth It?",
+    description:
+      "A store-bought windshield repair kit costs under $20. Here's when one makes sense, when to skip it, and what a mobile repair costs in Little Rock.",
+    excerpt:
+      "A kit is cheap, but you get one good shot at a chip. Here's when it makes sense and when to call first.",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    readingTime: "2 min read",
+    body: [
+      {
+        type: "p",
+        text: "Sometimes. If it's a tiny chip off to the side on an older car, a kit can buy you some time. If you plan on keeping that windshield, get the chip looked at first. You really only get one good shot at it.",
+      },
+      { type: "h2", text: "What you get for $20" },
+      {
+        type: "p",
+        text: "Most kits come with a small syringe, a sticky ring and some resin. You pull the air out, push the resin in and let the sun harden it. Plan on about an hour. Even when it goes well, you'll still see the chip.",
+      },
+      { type: "h2", text: "Where kits go wrong" },
+      {
+        type: "ul",
+        items: [
+          "Air stays in the break, so you end up with bubbles and a weak spot.",
+          "Dirt or water gets sealed in with the resin.",
+          "Once that resin hardens, it's in the way. There's a lot less we can do for that chip.",
+        ],
+      },
+      { type: "h2", text: "Skip the kit if" },
+      {
+        type: "ul",
+        items: [
+          "The chip is bigger than a quarter.",
+          "It's right in front of the driver.",
+          "It's near the edge of the glass.",
+          "It has already started to crack.",
+        ],
+      },
+      { type: "h2", text: "What it costs to have us do it" },
+      {
+        type: "p",
+        text: "Chips run $65 to $85. If you have comprehensive coverage, it's often $0, so check that before you buy a kit. We come to you, it takes about 30 minutes, and it has a 3-year warranty. If the windshield ever has to be replaced, what you paid us comes off the new glass through our partner shop.",
+      },
+      {
+        type: "callout",
+        text: "Thinking about a kit? Put clear tape over the chip and text us a photo first. If it can't be repaired, we'll tell you.",
+        cta: { label: "Get a Free Quote", href: "/contact" },
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
