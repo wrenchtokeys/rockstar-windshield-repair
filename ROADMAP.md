@@ -126,7 +126,7 @@ These require info only the business owner has:
 - [ ] **Finish the Google Business Profile** as a *service-area business*
       (hide street address; add service-area cities: Little Rock, North Little
       Rock, East End, Sheridan, Benton, Bryant, Jacksonville, Sherwood,
-      Maumelle, Hot Springs).
+      Maumelle).
 - [ ] **Set GBP categories** — Primary: `Auto glass repair service`;
       Secondary: `Auto repair shop`.
 - [ ] **Keep asking for reviews.** There are 2 real 5-star reviews so far

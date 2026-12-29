@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "What areas do you serve?",
     answer:
-      "We serve Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, Sherwood, Maumelle, Jacksonville and Hot Springs. Somewhere in between, or not sure? Text us where you are and we'll tell you.",
+      "We serve Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, Sherwood, Maumelle and Jacksonville. Somewhere in between, or not sure? Text us where you are and we'll tell you.",
   },
   {
     question: "How much does windshield repair cost?",

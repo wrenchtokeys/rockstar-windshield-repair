@@ -77,11 +77,6 @@ export const SERVICE_CITIES = [
     description:
       "We serve the Maumelle community with convenient mobile windshield repair — at your home, office, or wherever you are.",
   },
-  {
-    name: "Hot Springs",
-    description:
-      "We extend our mobile service to Hot Springs and Garland County for windshield chip and crack repair.",
-  },
 ] as const;
 
 export const PRICING = {
