@@ -132,7 +132,7 @@ export const TOWNS: Town[] = [
     ],
     question: {
       q: "How far past Jacksonville do you go?",
-      a: "Jacksonville is as far as we go in that direction. If you live a little past it, we can meet you in Jacksonville.",
+      a: "Jacksonville is as far as we go in that direction. Close by and not sure? Text us where you are and we'll tell you.",
     },
   },
 ];
