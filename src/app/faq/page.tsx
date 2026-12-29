@@ -55,7 +55,7 @@ const faqs = [
   {
     question: "Do you work on classic and collector cars?",
     answer:
-      "We do — and repair is often the smartest option for them. Replacement glass for older and collector vehicles can be expensive, hard to source, or impossible to match, so saving the original windshield is exactly what we specialize in. We work carefully around trim and original seals, we're fully insured, and if we don't believe a repair will do your glass justice, we'll tell you before we ever touch it.",
+      "We do — and repair is often the smartest option for them. Replacement glass for older and collector vehicles can be expensive, hard to source, or impossible to match, so saving the original windshield is exactly what we specialize in. We work carefully around trim and original seals, and if we don't believe a repair will do your glass justice, we'll tell you before we ever touch it.",
   },
   {
     question: "Can I drive right after the repair?",
@@ -71,11 +71,6 @@ const faqs = [
     question: "What if my chip spreads into a crack before I can get it repaired?",
     answer:
       "Call us as soon as possible. Temperature changes, rough roads, and even closing your car door can cause a chip to spread. The sooner we repair it, the better the result. A $65 chip repair today can save you a $400+ windshield replacement next week. Don't wait.",
-  },
-  {
-    question: "Is Rockstar Windshield Repair insured?",
-    answer:
-      "Yes — we carry full liability insurance on every job. That means if anything happens to your vehicle while we're working on it, you're covered. You should never let anyone touch your windshield who can't show proof of insurance.",
   },
   {
     question: "Do you offer a warranty on repairs?",

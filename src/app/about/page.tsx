@@ -4,7 +4,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import Card from "@/components/ui/Card";
 import Button from "@/components/ui/Button";
 import Breadcrumbs from "@/components/common/Breadcrumbs";
-import { Target, Heart, Zap, Users, ShieldCheck, MapPin, Award, Wrench } from "lucide-react";
+import { Target, Heart, Zap, Users, MapPin, Award, Wrench } from "lucide-react";
 
 export const metadata: Metadata = createMetadata(
   "About Us",
@@ -24,12 +24,6 @@ const trustSignals = [
     title: "Repair-Only Specialists",
     description:
       "Windshield repair is all we do — chips, star breaks, and cracks up to 18 inches. Because we don't sell replacements, our repair recommendation is always the honest one.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Fully Insured",
-    description:
-      "We carry general liability insurance on every job. Never let anyone touch your windshield who can't show proof of coverage — with us, you're protected.",
   },
   {
     icon: Award,
@@ -98,21 +92,20 @@ export default function AboutPage() {
             anywhere else across Central Arkansas.
           </p>
           <p>
-            We&apos;re fully insured with general liability coverage, and we
-            work directly with insurance companies so that most repairs cost
+            We work directly with insurance companies so that most repairs cost
             you nothing out of pocket. Every job is backed by our 3-year
             warranty on workmanship — because we stand behind our work, period.
           </p>
         </div>
 
-        {/* E-E-A-T: experience, specialization, insurance, and warranty
-            spelled out so both customers and search engines can see the
-            trust signals behind the business. */}
+        {/* E-E-A-T: experience, specialization, and warranty spelled out so
+            both customers and search engines can see the trust signals
+            behind the business. */}
         <div className="mt-16">
           <SectionHeading subtitle="The credentials and commitments behind every repair.">
             Why You Can Trust Us
           </SectionHeading>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 md:grid-cols-3">
             {trustSignals.map((item) => (
               <Card key={item.title} className="text-center">
                 <item.icon className="mx-auto h-10 w-10 text-blue-600" />

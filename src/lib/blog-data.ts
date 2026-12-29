@@ -440,7 +440,7 @@ export const POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "No contracts, no minimums, no phone tree. You text or call, we schedule a yard visit, and we handle every chipped windshield in one pass. We're owner-operated and fully insured with general liability coverage, so bringing us onto your lot is paperwork-free. Every repair carries the same 3-year warranty our retail customers get, and we serve yards across Little Rock, North Little Rock, Benton, Bryant, Jacksonville, Sheridan, and the rest of Central Arkansas.",
+        text: "No contracts, no minimums, no phone tree. You text or call, we schedule a yard visit, and we handle every chipped windshield in one pass. We're owner-operated, so you deal with the person doing the repairs. Every repair carries the same 3-year warranty our retail customers get, and we serve yards across Little Rock, North Little Rock, Benton, Bryant, Jacksonville, Sheridan, and the rest of Central Arkansas.",
       },
       {
         type: "p",

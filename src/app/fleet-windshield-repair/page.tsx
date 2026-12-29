@@ -24,7 +24,7 @@ const points = [
   "Later repairs on that same windshield are discounted, until the glass gets replaced",
   `After ${PRICING.fleetMaxRepairsPerUnit} repairs on one windshield, we'll tell you to replace it`,
   "After-hours calls for established fleets",
-  "Fully insured, with a 3-year warranty on every repair",
+  "3-year warranty on every repair",
 ];
 
 const serviceSchema = {

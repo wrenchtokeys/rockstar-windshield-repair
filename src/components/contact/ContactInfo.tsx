@@ -1,4 +1,4 @@
-import { Phone, Mail, Clock, MapPin, Shield, MessageSquare } from "lucide-react";
+import { Phone, Mail, Clock, MapPin, MessageSquare } from "lucide-react";
 import { BUSINESS } from "@/lib/constants";
 
 export default function ContactInfo() {
@@ -71,16 +71,6 @@ export default function ContactInfo() {
           <p className="font-semibold">{BUSINESS.hours.weekdays}</p>
           <p className="text-sm text-zinc-400">{BUSINESS.hours.saturday}</p>
           <p className="text-sm text-zinc-400">{BUSINESS.hours.sunday}</p>
-        </div>
-      </div>
-
-      <div className="flex items-center gap-3 text-zinc-300">
-        <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-600/10">
-          <Shield className="h-5 w-5 text-blue-600" />
-        </div>
-        <div>
-          <p className="text-xs text-zinc-400">Insurance</p>
-          <p className="font-semibold">Fully Insured</p>
         </div>
       </div>
     </div>

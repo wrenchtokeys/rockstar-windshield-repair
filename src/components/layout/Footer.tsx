@@ -22,7 +22,7 @@ export default function Footer() {
               Professional mobile windshield repair in{" "}
               {BUSINESS.address.city}, {BUSINESS.address.state} and across
               Central Arkansas — trusted by trucking fleets and everyday
-              drivers alike. Fully insured.
+              drivers alike.
             </p>
           </div>
 
