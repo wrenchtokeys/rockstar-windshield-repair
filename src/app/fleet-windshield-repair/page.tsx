@@ -13,14 +13,15 @@ const QUOTE_HREF = "/contact?service=Fleet+%26+Trucking";
 
 export const metadata: Metadata = createMetadata(
   "Fleet Windshield Repair in Little Rock, AR",
-  "Chipped windshields on your trucks? We come to your yard around Little Rock, check the glass and fix it on the spot. Free lot checks, volume pricing.",
+  "Chipped windshields on your trucks? We come to your yard around Little Rock, check the glass and fix it on the spot. Free lot checks, repairs from $50.",
   PATH
 );
 
 const points = [
   "We come to your yard and fix several trucks in one visit",
   "Lot checks are free. You only pay for the repairs we make",
-  "The price per repair drops when a windshield needs more than one",
+  `Priced by how many vehicles you have, as little as $${PRICING.fleetFrom} for the first repair on a windshield`,
+  "Later repairs on that same windshield are discounted, until the glass gets replaced",
   `After ${PRICING.fleetMaxRepairsPerUnit} repairs on one windshield, we'll tell you to replace it`,
   "After-hours calls for established fleets",
   "Fully insured, with a 3-year warranty on every repair",

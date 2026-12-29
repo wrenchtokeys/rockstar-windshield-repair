@@ -10,7 +10,7 @@ import { MapPin } from "lucide-react";
 
 export const metadata: Metadata = createMetadata(
   "Mobile Windshield Repair Service Area",
-  "Rockstar Windshield Repair serves Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, and surrounding Central Arkansas communities with fast mobile windshield repair.",
+  "We fix windshield chips and cracks where you're parked: Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, Jacksonville and more.",
   "/service-area"
 );
 
@@ -70,8 +70,8 @@ export default function ServiceAreaPage() {
 
         <div className="mt-12 text-center">
           <p className="mb-4 text-zinc-400">
-            Don&apos;t see your area? Give us a call — we may still be able to
-            come to you!
+            Not sure if we come to you? Text us where you are and we&apos;ll
+            tell you.
           </p>
           <Button href="/contact">Schedule Your Repair</Button>
           <p className="mt-6 text-sm text-zinc-500">

@@ -10,10 +10,8 @@ top. Read this before starting new work — it has context that isn't in
 
 ## 2026-12-29 — Town pages, fleet page, review schema fix
 
-**On branch `seo/local-pages-dec-2026`, not merged when written.**
-
-- Five town pages at `/windshield-repair/[town]` from `src/lib/towns.ts`
-  (Benton, Bryant, Sheridan, East End, North Little Rock) and a fleet page at
+- Six town pages at `/windshield-repair/[town]` from `src/lib/towns.ts`
+  (Benton, Bryant, Sheridan, East End, North Little Rock, Jacksonville) and a fleet page at
   `/fleet-windshield-repair`. Linked from the nav, footer and service-area page.
 - Homepage H1 now says what the business does and where. Titles on services,
   reviews, FAQ, gallery and contact say "windshield repair".
@@ -21,12 +19,13 @@ top. Read this before starting new work — it has context that isn't in
   `/reviews` repeated the rating already on the global AutoRepair node.
 - FAQ schema now lives only on `/faq`, built from the visible questions.
 - Removed a claim that Arkansas law makes insurers cover repairs. It doesn't.
+- Fleet price wording: by number of vehicles, as little as $50 for the first
+  repair, later repairs on the same windshield discounted until it's replaced.
+  The old $50 to $25 ladder is gone everywhere. Don't publish a ladder again.
+- Cabot removed: too far. Jacksonville is the limit in that direction.
+- Share image is now a real 1200x630 card (`public/images/og.png`).
 - Sitemap dates are fixed instead of "now", which changed every night.
 - Desktop nav starts at `xl` because of the extra Fleets link.
-
-**Check before merging:** this was rendered and type-checked with stubs only,
-because dependencies were not installed in that session. Run `npm run build`
-and look at the header at about 1280px.
 
 ---
 

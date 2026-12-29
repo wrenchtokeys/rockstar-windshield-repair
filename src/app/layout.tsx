@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     siteName: BUSINESS.name,
     images: [
       {
-        url: `/images/logo.png`,
+        url: `/images/og.png`,
         width: 1200,
         height: 630,
         alt: BUSINESS.name,
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: [`/images/logo.png`],
+    images: [`/images/og.png`],
   },
   robots: {
     index: true,

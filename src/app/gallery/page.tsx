@@ -100,9 +100,9 @@ export default function GalleryPage() {
               {/* Card info */}
               <div className="px-6 py-5">
                 <div className="flex items-center justify-between">
-                  <h3 className="font-heading text-lg font-bold uppercase tracking-wider text-white">
+                  <h2 className="font-heading text-lg font-bold uppercase tracking-wider text-white">
                     {item.title}
-                  </h3>
+                  </h2>
                   <span className="rounded-full bg-blue-600/10 px-3 py-1 text-xs font-semibold text-blue-400">
                     {item.tag}
                   </span>

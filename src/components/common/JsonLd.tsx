@@ -76,7 +76,7 @@ export default async function JsonLd() {
             "@type": "Service",
             name: "Fleet & Trucking Windshield Repair",
             description:
-              "Our specialty: windshield repair for trucking companies and commercial fleets. Volume pricing from $50 down to $25 per repair, on-site yard service, and priority scheduling.",
+              "Our specialty: windshield repair for trucking companies and commercial fleets. Priced by number of vehicles, as little as $50 for the first repair, with later repairs on the same windshield discounted until it's replaced. On-site yard service.",
           },
         },
         {

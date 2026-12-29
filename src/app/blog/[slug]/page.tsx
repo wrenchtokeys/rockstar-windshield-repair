@@ -90,7 +90,10 @@ export default async function BlogPostPage({
   const post = getPost(slug);
   if (!post) notFound();
 
-  const related = POSTS.filter((p) => p.slug !== post.slug).slice(0, 2);
+  // The next two posts, wrapping around, so every post gets linked to
+  // instead of always the same first two.
+  const at = POSTS.indexOf(post);
+  const related = [1, 2].map((step) => POSTS[(at + step) % POSTS.length]);
 
   const articleSchema = {
     "@context": "https://schema.org",

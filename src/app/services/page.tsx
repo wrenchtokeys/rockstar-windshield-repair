@@ -10,7 +10,7 @@ import { CheckCircle, BadgeDollarSign, Truck } from "lucide-react";
 
 export const metadata: Metadata = createMetadata(
   "Windshield Repair Services & Prices",
-  "Fleet & trucking windshield repair specialists in Little Rock, AR — volume pricing from $50 down to $25 per repair, done at your yard. Chip repair ($65–$85) and crack repair ($125) for everyday drivers, often $0 with insurance.",
+  "Fleet & trucking windshield repair specialists in Little Rock, AR — repairs from $50, done at your yard. Chips $65–$85 and cracks $125 for everyday drivers, often $0 with insurance.",
   "/services"
 );
 
@@ -98,20 +98,16 @@ export default function ServicesPage() {
                 </h3>
               </div>
               <p className="mt-6 text-zinc-300">
-                Qualifying fleets get volume pricing that beats retail from the
-                very first repair — starting at{" "}
+                Fleet pricing goes by how many vehicles you have, with the
+                first repair on a windshield as little as{" "}
                 <span className="font-heading text-2xl font-bold text-white">
-                  ${PRICING.fleetLadder[0]}
-                </span>{" "}
-                and dropping to as low as{" "}
-                <span className="font-heading text-2xl font-bold text-white">
-                  ${PRICING.fleetLadder[PRICING.fleetLadder.length - 1]}
-                </span>{" "}
-                per repair.
+                  ${PRICING.fleetFrom}
+                </span>
+                . Later repairs on that same windshield are discounted, until
+                the glass gets replaced.
               </p>
               <ul className="mt-6 space-y-3">
                 {[
-                  "Volume discounts that grow with each repair per unit",
                   `Up to ${PRICING.fleetMaxRepairsPerUnit} repairs per windshield before we recommend replacement`,
                   "We come to your yard — zero vehicle downtime",
                   "Free routine lot checks — you only pay for repairs we make",

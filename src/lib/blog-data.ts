@@ -386,11 +386,11 @@ export const POSTS: BlogPost[] = [
     slug: "fleet-windshield-repair-how-fleet-managers-cut-glass-costs",
     title: "Fleet Windshield Repair: How Fleet Managers Cut Glass Costs",
     description:
-      "On-site fleet windshield repair keeps trucks on the road and glass budgets down. Volume pricing from $50 per repair, zero downtime, one visit for the whole yard.",
+      "On-site fleet windshield repair keeps trucks on the road and glass budgets down. Repairs from $50, zero downtime, one visit for the whole yard.",
     excerpt:
-      "Pulling trucks off routes for glass shops burns money twice. Here's how on-yard repair and volume pricing change the math for fleets.",
+      "Pulling trucks off routes for glass shops burns money twice. Here's how on-yard repair and fleet pricing change the math.",
     published: "2026-07-24",
-    updated: "2026-07-24",
+    updated: "2026-12-29",
     readingTime: "6 min read",
     body: [
       {
@@ -411,25 +411,15 @@ export const POSTS: BlogPost[] = [
       },
       {
         type: "h2",
-        text: "Volume pricing that rewards catching chips early",
+        text: "Pricing that rewards catching chips early",
       },
       {
         type: "p",
-        text: "Fleet glass deserves fleet pricing, and ours is built to make the cheap fix the obvious one. Repairs on the same unit step down in price the more of them we do:",
-      },
-      {
-        type: "ul",
-        items: [
-          "1st repair on a windshield: $50",
-          "2nd repair: $40",
-          "3rd repair: $35",
-          "4th repair: $30",
-          "5th repair: $25",
-        ],
+        text: "Fleet pricing goes by how many vehicles you have, with the first repair on a windshield as little as $50. Later repairs on that same windshield are discounted, until the glass gets replaced. So the longer we look after a truck, the less each repair on it costs.",
       },
       {
         type: "p",
-        text: "That ladder exists because trucks live on the highway and windshields collect chips as a matter of course. After the fifth repair on a single windshield, we'll tell you straight that it's time to replace the glass rather than keep patching it — we're repair-only, so that recommendation costs us business, which is exactly why you can trust it.",
+        text: "We price it that way because trucks live on the highway and windshields collect chips as a matter of course. After the fifth repair on a single windshield, we'll tell you straight that it's time to replace the glass rather than keep patching it — we're repair-only, so that recommendation costs us business, which is exactly why you can trust it.",
       },
       {
         type: "h2",
@@ -442,7 +432,7 @@ export const POSTS: BlogPost[] = [
       {
         type: "callout",
         text: "Want windshield problems off your plate entirely? Set up a recurring walk-through — we check the yard, repair what needs it, and leave you a per-unit record for your files.",
-        cta: { label: "Talk Fleet Service", href: "/contact" },
+        cta: { label: "Talk Fleet Service", href: "/fleet-windshield-repair" },
       },
       {
         type: "h2",
@@ -454,12 +444,12 @@ export const POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Fleet windshield costs aren't fixed — they're a function of how early you catch the damage. Catch chips at $50 on your own lot, and the replacement line in your budget mostly stops growing.",
+        text: "Fleet windshield costs aren't fixed — they're a function of how early you catch the damage. Catch chips early on your own lot, and the replacement line in your budget mostly stops growing.",
       },
       {
         type: "callout",
-        text: "Managing 5 trucks or 50, the math works the same. Tell us about your fleet and we'll set up a first yard visit.",
-        cta: { label: "Request Fleet Service", href: "/contact" },
+        text: "Tell us how many trucks you have and where they park, and we'll set up a first yard visit.",
+        cta: { label: "Request Fleet Service", href: "/contact?service=Fleet+%26+Trucking" },
       },
     ],
   },
@@ -471,7 +461,7 @@ export const POSTS: BlogPost[] = [
     excerpt:
       "A cracked windshield can write up a CDL driver at inspection. Here's what the federal rules actually allow — and how to stay ahead of them.",
     published: "2026-07-27",
-    updated: "2026-07-27",
+    updated: "2026-12-29",
     readingTime: "6 min read",
     body: [
       {
@@ -521,12 +511,12 @@ export const POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "For owner-operators, that's your CSA score and your schedule you're protecting. For fleet managers, it's a yard's worth of windshields — which is exactly why we run recurring fleet visits with volume pricing that starts at $50 a repair and steps down from there. Either way, the playbook is the same: walk your glass regularly, tape fresh chips, and get them sealed before the highway finishes the job.",
+        text: "For owner-operators, that's your CSA score and your schedule you're protecting. For fleet managers, it's a yard's worth of windshields — which is exactly why we run recurring fleet visits with repairs as little as $50, depending on how many vehicles you have. Either way, the playbook is the same: walk your glass regularly, tape fresh chips, and get them sealed before the highway finishes the job.",
       },
       {
         type: "callout",
         text: "We come to yards, terminals, and job sites across Little Rock and Central Arkansas. Keep your glass legal without parking a truck.",
-        cta: { label: "Request Service", href: "/contact" },
+        cta: { label: "See Fleet Service", href: "/fleet-windshield-repair" },
       },
     ],
   },

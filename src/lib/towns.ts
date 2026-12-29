@@ -115,6 +115,26 @@ export const TOWNS: Town[] = [
       a: "Yes. Most of our work is fleets. We come to the yard, check the glass and repair what needs it without the trucks leaving.",
     },
   },
+  {
+    slug: "jacksonville-ar",
+    name: "Jacksonville",
+    county: "Pulaski County",
+    description:
+      "Windshield chip and crack repair in Jacksonville, AR. We come to your home or work, about 30 minutes for most repairs. Text a photo for a quote.",
+    intro: [
+      "The highway between Jacksonville and Little Rock is a good place to pick up a rock chip. If you got one on the drive, text us a photo when you're parked.",
+      "We'll tell you if it can be repaired and what it costs. Then we come to you, at home or at work, and fix it there.",
+    ],
+    meetUs: [
+      "At home in Jacksonville",
+      "In the lot where you work",
+      "At your shop or yard, if it's more than one vehicle",
+    ],
+    question: {
+      q: "How far past Jacksonville do you go?",
+      a: "Jacksonville is as far as we go in that direction. If you live a little past it, we can meet you in Jacksonville.",
+    },
+  },
 ];
 
 export function getTown(slug: string): Town | undefined {

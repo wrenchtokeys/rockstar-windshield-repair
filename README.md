@@ -338,12 +338,12 @@ aws amplify list-jobs --app-id d12me65ddm59c9 --branch-name main \
 - Crack Repair (up to 12 inches)
 - Mobile Service (we come to you)
 - Insurance Claims (direct billing, zero out-of-pocket)
-- Fleet & Commercial (priority scheduling, volume pricing)
+- Fleet & Commercial (priority scheduling, priced by number of vehicles)
 - Windshield Assessment (free damage evaluation)
 
 ## Service Area
 
-Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, Jacksonville, Cabot, Sherwood, Maumelle, Hot Springs
+Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, Jacksonville, Sherwood, Maumelle, Hot Springs
 
 ## Contact
 

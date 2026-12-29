@@ -16,7 +16,8 @@ export const SERVICES: ServiceItem[] = [
       "Our specialty. Most of our work is trucking companies and commercial fleets — we come to your yard, knock out multiple units in one visit, and make sure your trucks are done right.",
     icon: Building2,
     features: [
-      "Volume pricing from $50 down to $25 per repair",
+      "As little as $50, by number of vehicles",
+      "Later repairs on the same windshield are discounted",
       "Multiple units repaired in one yard visit",
       "After-hours emergency calls for established fleets",
       "Zero downtime — repairs done between routes",

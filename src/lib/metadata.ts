@@ -4,7 +4,7 @@ import { BUSINESS } from "./constants";
 interface MetadataOptions {
   // Use "article" for blog posts so the Open Graph type is correct.
   type?: "website" | "article";
-  // Absolute or root-relative image path. Defaults to the logo.
+  // Absolute or root-relative 1200x630 image. Defaults to the share card.
   image?: string;
   publishedTime?: string;
   modifiedTime?: string;
@@ -23,7 +23,7 @@ export function createMetadata(
     ? image.startsWith("http")
       ? image
       : `https://${BUSINESS.domain}${image}`
-    : `https://${BUSINESS.domain}/images/logo.png`;
+    : `https://${BUSINESS.domain}/images/og.png`;
 
   return {
     title,

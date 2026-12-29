@@ -35,12 +35,12 @@ const faqs = [
   {
     question: "What areas do you serve?",
     answer:
-      "We serve Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, Jacksonville, Cabot, Sherwood, Maumelle, Hot Springs, and all surrounding Central Arkansas communities. If you're within about an hour of Little Rock, give us a call — we probably cover your area.",
+      "We serve Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, Sherwood, Maumelle, Jacksonville and Hot Springs. Somewhere in between, or not sure? Text us where you are and we'll tell you.",
   },
   {
     question: "How much does windshield repair cost?",
     answer:
-      "Chip repairs run $65–$85 depending on how far we travel to you. Crack repairs (4–18 inches) are a flat $125. Fleet and commercial accounts get volume pricing starting at $50 per repair and dropping as low as $25. But here's the thing: if you have comprehensive insurance, your repair is almost always covered at zero cost to you. We'll check your coverage before we start so there are no surprises.",
+      "Chip repairs run $65–$85 depending on how far we travel to you. Crack repairs (4–18 inches) are a flat $125. Fleet pricing goes by how many vehicles you have, with the first repair on a windshield as little as $50. Later repairs on that same windshield are discounted, until the glass gets replaced. But here's the thing: if you have comprehensive insurance, your repair is almost always covered at zero cost to you. We'll check your coverage before we start so there are no surprises.",
   },
   {
     question: "Should I repair or replace my windshield?",
@@ -65,7 +65,7 @@ const faqs = [
   {
     question: "Do you work on fleet vehicles and commercial trucks?",
     answer:
-      "It's our specialty — most of our work is trucking companies and commercial fleets across Central Arkansas. Qualifying fleets get volume pricing that starts at $50 per repair and drops as low as $25, with priority scheduling and multiple vehicles serviced in one visit at your yard or facility. Fleet managers love us because there's zero vehicle downtime — we come to you and repairs take under 30 minutes per vehicle. We can even set up routine lot checks at no charge: if we walk your yard and find nothing to fix, the visit is free — you only ever pay for repairs we actually make. And we take after-hours emergency calls, especially for established fleets — if a truck catches a chip on a tight schedule, we'll meet it wherever it is and get it back on the road. Fleet accounts always come first on our schedule. Reach out for a personalized fleet quote.",
+      "It's our specialty — most of our work is trucking companies and commercial fleets across Central Arkansas. Fleet pricing goes by how many vehicles you have, with the first repair on a windshield as little as $50. Later repairs on that same windshield are discounted, until the glass gets replaced. Fleets get priority scheduling, and we can do multiple vehicles in one visit at your yard or facility. Fleet managers love us because there's zero vehicle downtime — we come to you and repairs take under 30 minutes per vehicle. We can even set up routine lot checks at no charge: if we walk your yard and find nothing to fix, the visit is free — you only ever pay for repairs we actually make. And we take after-hours emergency calls, especially for established fleets — if a truck catches a chip on a tight schedule, we'll meet it wherever it is and get it back on the road. Fleet accounts always come first on our schedule. Reach out for a personalized fleet quote.",
   },
   {
     question: "What if my chip spreads into a crack before I can get it repaired?",

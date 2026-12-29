@@ -67,7 +67,7 @@ export default function Hero({ summary }: HeroProps) {
             href="/fleet-windshield-repair"
             className="font-semibold text-zinc-300 transition-colors hover:text-blue-400"
           >
-            Volume pricing &amp; after-hours fleet support &rarr;
+            We come to your yard, from $50 &rarr;
           </Link>
         </p>
       </div>

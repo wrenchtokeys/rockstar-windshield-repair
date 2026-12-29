@@ -68,14 +68,9 @@ export const SERVICE_CITIES = [
       "From the air force base to downtown Jacksonville, we bring professional windshield repair right to your location.",
   },
   {
-    name: "Cabot",
-    description:
-      "Cabot and Lonoke County residents enjoy the same fast, mobile service we're known for across Central Arkansas.",
-  },
-  {
     name: "Sherwood",
     description:
-      "Sherwood residents are just minutes from our service hub. We offer quick response times throughout the area.",
+      "We cover Sherwood too. We'll meet you at home, at work or wherever the car is parked.",
   },
   {
     name: "Maumelle",
@@ -95,9 +90,10 @@ export const PRICING = {
   crack: 125,
   crackMinInches: 4,
   crackMaxInches: 18,
-  // Fleet volume ladder: price per repair on the same unit, 1st through 5th.
-  // After 5 repairs on one windshield we recommend replacement.
-  fleetLadder: [50, 40, 35, 30, 25],
+  // Lowest first-repair price for a fleet. The actual price goes by how many
+  // vehicles the fleet has, so don't publish a fixed ladder. Later repairs on
+  // the same windshield are discounted until the glass is replaced.
+  fleetFrom: 50,
   fleetMaxRepairsPerUnit: 5,
 } as const;
 

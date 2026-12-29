@@ -125,7 +125,7 @@ These require info only the business owner has:
       incident in docs/SESSION_NOTES.md.
 - [ ] **Finish the Google Business Profile** as a *service-area business*
       (hide street address; add service-area cities: Little Rock, North Little
-      Rock, East End, Sheridan, Benton, Bryant, Jacksonville, Cabot, Sherwood,
+      Rock, East End, Sheridan, Benton, Bryant, Jacksonville, Sherwood,
       Maumelle, Hot Springs).
 - [ ] **Set GBP categories** — Primary: `Auto glass repair service`;
       Secondary: `Auto repair shop`.
