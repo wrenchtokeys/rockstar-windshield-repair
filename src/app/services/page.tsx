@@ -9,7 +9,7 @@ import Breadcrumbs from "@/components/common/Breadcrumbs";
 import { CheckCircle, BadgeDollarSign, Truck } from "lucide-react";
 
 export const metadata: Metadata = createMetadata(
-  "Services & Pricing",
+  "Windshield Repair Services & Prices",
   "Fleet & trucking windshield repair specialists in Little Rock, AR — volume pricing from $50 down to $25 per repair, done at your yard. Chip repair ($65–$85) and crack repair ($125) for everyday drivers, often $0 with insurance.",
   "/services"
 );
@@ -23,7 +23,7 @@ export default function ServicesPage() {
           as="h1"
           subtitle="Fleet and trucking specialists — with the same expert repair for everyday drivers."
         >
-          Our Services
+          Windshield Repair Services &amp; Prices
         </SectionHeading>
 
         {/* Fleet specialization banner */}
@@ -173,7 +173,7 @@ export default function ServicesPage() {
                     Have comprehensive coverage?
                   </span>{" "}
                   Most repairs are <span className="font-bold">$0 out of pocket</span>{" "}
-                  — insurance covers repair with no deductible, and we handle
+                  — most insurers waive the deductible for a repair, and we handle
                   the paperwork.
                 </p>
               </div>

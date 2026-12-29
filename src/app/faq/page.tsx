@@ -6,7 +6,7 @@ import Button from "@/components/ui/Button";
 import Breadcrumbs from "@/components/common/Breadcrumbs";
 
 export const metadata: Metadata = createMetadata(
-  "FAQ",
+  "Windshield Repair FAQ",
   "Common questions about windshield repair in Little Rock, AR. Insurance coverage, repair time, crack limits, mobile service, and more.",
   "/faq"
 );
@@ -15,7 +15,7 @@ const faqs = [
   {
     question: "Does insurance cover windshield repair?",
     answer:
-      "Yes — most auto insurance policies cover windshield repair with zero deductible. Arkansas law requires insurance companies to cover windshield repair without affecting your premium. We handle all the insurance paperwork for you, so in most cases you pay absolutely nothing out of pocket.",
+      "Usually, yes. If you carry comprehensive coverage, most insurers waive the deductible for a repair, so in most cases you pay nothing out of pocket. Arkansas doesn't require insurers to do that, so we check your coverage before we start. We handle the paperwork for you.",
   },
   {
     question: "How long does a windshield repair take?",
@@ -84,9 +84,25 @@ const faqs = [
   },
 ];
 
+// Built from the visible questions so the schema can never say something the
+// page doesn't.
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
+};
+
 export default function FAQPage() {
   return (
     <div className="bg-zinc-950 py-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <Breadcrumbs items={[{ label: "FAQ", href: "/faq" }]} />
       <div className="mx-auto max-w-3xl px-4">
         <SectionHeading
@@ -102,9 +118,9 @@ export default function FAQPage() {
               key={i}
               className="rounded-xl border border-zinc-800 bg-zinc-900 p-6"
             >
-              <h3 className="font-heading text-lg font-bold text-white">
+              <h2 className="font-heading text-lg font-bold text-white">
                 {faq.question}
-              </h3>
+              </h2>
               <p className="mt-3 leading-relaxed text-zinc-300">
                 {faq.answer}
               </p>

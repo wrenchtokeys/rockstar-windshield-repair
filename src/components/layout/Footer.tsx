@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, Clock } from "lucide-react";
 import { BUSINESS, NAV_LINKS } from "@/lib/constants";
+import { TOWNS } from "@/lib/towns";
 
 export default function Footer() {
   return (
@@ -81,7 +82,22 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-zinc-800 pt-6 text-center text-sm text-zinc-400">
+        <nav
+          aria-label="Towns we serve"
+          className="mt-10 flex flex-wrap justify-center gap-x-6 gap-y-2"
+        >
+          {TOWNS.map((town) => (
+            <Link
+              key={town.slug}
+              href={`/windshield-repair/${town.slug}`}
+              className="text-sm text-zinc-400 transition-colors hover:text-blue-600"
+            >
+              Windshield repair in {town.name}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="mt-8 border-t border-zinc-800 pt-6 text-center text-sm text-zinc-400">
           <p>
             &copy; {new Date().getFullYear()} {BUSINESS.name}. All rights
             reserved.

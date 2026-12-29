@@ -8,6 +8,28 @@ top. Read this before starting new work — it has context that isn't in
 
 ---
 
+## 2026-12-29 — Town pages, fleet page, review schema fix
+
+**On branch `seo/local-pages-dec-2026`, not merged when written.**
+
+- Five town pages at `/windshield-repair/[town]` from `src/lib/towns.ts`
+  (Benton, Bryant, Sheridan, East End, North Little Rock) and a fleet page at
+  `/fleet-windshield-repair`. Linked from the nav, footer and service-area page.
+- Homepage H1 now says what the business does and where. Titles on services,
+  reviews, FAQ, gallery and contact say "windshield repair".
+- Fixed Search Console's critical "Review has multiple aggregate ratings":
+  `/reviews` repeated the rating already on the global AutoRepair node.
+- FAQ schema now lives only on `/faq`, built from the visible questions.
+- Removed a claim that Arkansas law makes insurers cover repairs. It doesn't.
+- Sitemap dates are fixed instead of "now", which changed every night.
+- Desktop nav starts at `xl` because of the extra Fleets link.
+
+**Check before merging:** this was rendered and type-checked with stubs only,
+because dependencies were not installed in that session. Run `npm run build`
+and look at the header at about 1280px.
+
+---
+
 ## 2026-07-28 — Automated review requests (email + SMS) and toll-free provisioning
 
 **What shipped** (branch `feature/auto-review-emails`, pending merge to main):

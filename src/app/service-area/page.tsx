@@ -5,10 +5,11 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import Button from "@/components/ui/Button";
 import Breadcrumbs from "@/components/common/Breadcrumbs";
 import { SERVICE_CITIES, BUSINESS } from "@/lib/constants";
+import { getTownByName } from "@/lib/towns";
 import { MapPin } from "lucide-react";
 
 export const metadata: Metadata = createMetadata(
-  "Service Area — Little Rock, East End & Sheridan, AR",
+  "Mobile Windshield Repair Service Area",
   "Rockstar Windshield Repair serves Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, and surrounding Central Arkansas communities with fast mobile windshield repair.",
   "/service-area"
 );
@@ -22,24 +23,35 @@ export default function ServiceAreaPage() {
           as="h1"
           subtitle="We bring professional windshield repair to your doorstep across Central Arkansas."
         >
-          Service Area
+          Where We Come to You
         </SectionHeading>
 
         <div className="grid gap-6 md:grid-cols-2">
-          {SERVICE_CITIES.map((city) => (
-            <div
-              key={city.name}
-              className="rounded-lg border border-zinc-800 bg-zinc-900 p-6"
-            >
-              <div className="flex items-center gap-2">
-                <MapPin className="h-5 w-5 text-blue-600" />
-                <h3 className="font-heading text-lg font-bold uppercase tracking-wider text-white">
-                  {city.name}, {BUSINESS.address.state}
-                </h3>
+          {SERVICE_CITIES.map((city) => {
+            const town = getTownByName(city.name);
+            return (
+              <div
+                key={city.name}
+                className="rounded-lg border border-zinc-800 bg-zinc-900 p-6"
+              >
+                <div className="flex items-center gap-2">
+                  <MapPin className="h-5 w-5 text-blue-600" />
+                  <h2 className="font-heading text-lg font-bold uppercase tracking-wider text-white">
+                    {city.name}, {BUSINESS.address.state}
+                  </h2>
+                </div>
+                <p className="mt-2 text-sm text-zinc-400">{city.description}</p>
+                {town && (
+                  <Link
+                    href={`/windshield-repair/${town.slug}`}
+                    className="mt-3 inline-block text-sm font-semibold text-blue-500 transition-colors hover:text-blue-400"
+                  >
+                    Windshield repair in {town.name} &rarr;
+                  </Link>
+                )}
               </div>
-              <p className="mt-2 text-sm text-zinc-400">{city.description}</p>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Map Embed */}

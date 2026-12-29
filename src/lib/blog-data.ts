@@ -27,16 +27,16 @@ export const POSTS: BlogPost[] = [
     slug: "does-insurance-cover-windshield-repair-in-arkansas",
     title: "Does Insurance Cover Windshield Repair in Arkansas?",
     description:
-      "Most Arkansas drivers with comprehensive coverage pay $0 for windshield repair — no deductible, no premium hike. Here's how it works and how to file.",
+      "Most Arkansas drivers with comprehensive coverage pay $0 for windshield repair, because insurers usually waive the deductible. Here's how it works and how to file.",
     excerpt:
       "If you carry comprehensive coverage, your chip repair is almost certainly free. Here's exactly how windshield glass claims work in Arkansas.",
     published: "2026-06-02",
-    updated: "2026-07-28",
+    updated: "2026-12-29",
     readingTime: "5 min read",
     body: [
       {
         type: "p",
-        text: "It's the first question almost every customer asks us, and it's a fair one: is this coming out of my pocket, or will insurance cover it? The short answer for most Arkansas drivers is good news. If you carry comprehensive coverage, your windshield repair is very likely covered at no cost to you — no deductible, and no effect on your premium. Let me walk you through why.",
+        text: "It's the first question almost every customer asks us, and it's a fair one: is this coming out of my pocket, or will insurance cover it? The short answer for most Arkansas drivers is good news. If you carry comprehensive coverage, your windshield repair is very likely covered at no cost to you. State law doesn't require that, but most insurers waive the deductible for a repair. Let me walk you through why.",
       },
       {
         type: "h2",
@@ -56,7 +56,7 @@ export const POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "This is the worry that keeps people from filing, so let's clear it up. A comprehensive glass claim for a rock chip is a no-fault claim — you didn't cause it, and the insurer knows that. In practice, a single windshield repair claim does not raise your premium. Insurers see these claims constantly and they price them in. Replacing a windshield repeatedly is a different story, but that's exactly why sealing a chip early is the smart move: it keeps a small, free claim from becoming a large one down the road.",
+        text: "This is the worry that keeps people from filing, so let's clear it up. A comprehensive glass claim for a rock chip is a no-fault claim — you didn't cause it, and the insurer knows that. One repair claim usually won't raise your premium, but every company sets its own rules, so ask your agent if you're worried about it. Replacing a windshield repeatedly is a different story, but that's exactly why sealing a chip early is the smart move: it keeps a small, free claim from becoming a large one down the road.",
       },
       {
         type: "h2",
@@ -259,7 +259,7 @@ export const POSTS: BlogPost[] = [
     excerpt:
       "No mystery pricing here. Chips are $65–$85, cracks are a flat $125, and with insurance most people pay nothing. Here's the full breakdown.",
     published: "2026-07-14",
-    updated: "2026-07-14",
+    updated: "2026-12-29",
     readingTime: "5 min read",
     body: [
       {
@@ -273,10 +273,10 @@ export const POSTS: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "Rock chips and stone breaks: $65–$85, depending on the size and type of the break.",
+          "Rock chips and stone breaks: $65–$85, depending on how far we drive to you.",
           "Cracks from 4 inches up to 18 inches: a flat $125, no matter where the crack sits in that range.",
           "Additional chips repaired in the same visit: discounted, since we're already on-site.",
-          "Mobile service anywhere in our Central Arkansas service area: included. We don't charge a trip fee.",
+          "Mobile service anywhere in our Central Arkansas service area: included. There's no separate trip fee on top.",
         ],
       },
       {

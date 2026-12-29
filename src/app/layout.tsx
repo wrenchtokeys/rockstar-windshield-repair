@@ -22,11 +22,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: `${BUSINESS.name} | Mobile Windshield Repair in ${BUSINESS.address.city}, ${BUSINESS.address.state}`,
+    default: `Mobile Windshield Repair in ${BUSINESS.address.city}, ${BUSINESS.address.state} | ${BUSINESS.name}`,
     template: `%s | ${BUSINESS.name}`,
   },
   description:
-    "Professional mobile windshield chip and crack repair in Little Rock, AR. Same-day service, insurance approved, 3-year warranty. We come to you.",
+    "Rock chip or crack? We come to you in Little Rock and Central Arkansas. Chips from $65, often $0 with insurance, 3-year warranty. Text a photo for a quote.",
   metadataBase: new URL(`https://${BUSINESS.domain}`),
   // Homepage canonical. Inner pages set their own absolute canonical via
   // createMetadata(); pages without one fall back to the site root here.

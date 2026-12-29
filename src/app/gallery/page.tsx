@@ -6,8 +6,8 @@ import Button from "@/components/ui/Button";
 import Breadcrumbs from "@/components/common/Breadcrumbs";
 
 export const metadata: Metadata = createMetadata(
-  "Gallery",
-  "See before and after photos of our windshield repair work in Little Rock, AR.",
+  "Before & After Windshield Repair Photos",
+  "Real before and after photos of windshield chips and cracks we repaired around Little Rock, AR, on cars and fleet trucks.",
   "/gallery"
 );
 

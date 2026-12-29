@@ -13,7 +13,7 @@ import Breadcrumbs from "@/components/common/Breadcrumbs";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = createMetadata(
-  "Contact Us",
+  "Free Windshield Repair Quote in Little Rock",
   "Get a free windshield repair quote in Little Rock, AR. Fill out our contact form or call us for same-day service.",
   "/contact"
 );
@@ -28,8 +28,8 @@ export default async function ContactPage({
     <div className="bg-zinc-950 py-20">
       <Breadcrumbs items={[{ label: "Contact", href: "/contact" }]} />
       <div className="mx-auto max-w-7xl px-4">
-        <SectionHeading as="h1" subtitle="Get your free quote in minutes.">
-          Contact Us
+        <SectionHeading as="h1" subtitle="Fastest way: text us a photo of the damage.">
+          Get a Free Quote
         </SectionHeading>
 
         <div className="grid gap-12 lg:grid-cols-5">

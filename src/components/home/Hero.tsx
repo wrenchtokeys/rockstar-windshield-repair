@@ -29,12 +29,12 @@ export default function Hero({ summary }: HeroProps) {
           </Link>
         )}
         <p className="mb-4 font-heading text-sm uppercase tracking-[0.3em] text-blue-400">
-          Little Rock&apos;s Premier Mobile Service
+          {BUSINESS.name}
         </p>
-        <h1 className="font-heading text-5xl font-bold uppercase leading-tight tracking-wider text-white md:text-7xl">
-          Rockstar
+        <h1 className="font-heading text-4xl font-bold uppercase leading-tight tracking-wider text-white sm:text-5xl md:text-6xl">
+          Mobile Windshield Repair
           <br />
-          <span className="text-blue-600">Windshield Repair</span>
+          <span className="text-blue-600">in Little Rock</span>
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-lg text-zinc-400 md:text-xl">
           Chips and cracks fixed in about 30 minutes — at your home, office, or
@@ -64,7 +64,7 @@ export default function Hero({ summary }: HeroProps) {
         <p className="mt-4 text-sm text-zinc-500">
           Fleet or trucking company?{" "}
           <Link
-            href="/services#fleet"
+            href="/fleet-windshield-repair"
             className="font-semibold text-zinc-300 transition-colors hover:text-blue-400"
           >
             Volume pricing &amp; after-hours fleet support &rarr;

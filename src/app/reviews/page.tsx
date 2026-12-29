@@ -12,7 +12,7 @@ import { BUSINESS } from "@/lib/constants";
 import { Star } from "lucide-react";
 
 export const metadata: Metadata = createMetadata(
-  "Reviews",
+  "Windshield Repair Reviews in Little Rock",
   "Read reviews from Rockstar Windshield Repair customers in Little Rock, AR. Mobile windshield chip and crack repair across Central Arkansas.",
   "/reviews"
 );
@@ -36,42 +36,29 @@ export default async function ReviewsPage() {
   const reviewLink = BUSINESS.googleReviewUrl;
   const profileLink = BUSINESS.googleProfileUrl;
 
-  // Review + AggregateRating schema, built only from real Google data so we
-  // never publish a fabricated rating. Nested inside the same AutoRepair node
-  // (@id) declared in the global JSON-LD, so search engines tie them together.
-  const reviewSchema =
-    hasReviews || summary
-      ? {
-          "@context": "https://schema.org",
-          "@type": "AutoRepair",
-          "@id": `https://${BUSINESS.domain}/#business`,
-          name: BUSINESS.name,
-          url: `https://${BUSINESS.domain}`,
-          ...(summary
-            ? {
-                aggregateRating: {
-                  "@type": "AggregateRating",
-                  ratingValue: summary.rating,
-                  reviewCount: summary.count,
-                },
-              }
-            : {}),
-          ...(hasReviews
-            ? {
-                review: reviews.map((r) => ({
-                  "@type": "Review",
-                  reviewRating: {
-                    "@type": "Rating",
-                    ratingValue: r.rating,
-                    bestRating: 5,
-                  },
-                  author: { "@type": "Person", name: r.name },
-                  reviewBody: r.text,
-                })),
-              }
-            : {}),
-        }
-      : null;
+  // Individual reviews only. The rating itself (aggregateRating) is already on
+  // the global AutoRepair node in JsonLd.tsx, and this shares its @id, so
+  // repeating it here gives the business two ratings. Search Console flagged
+  // that as critical on 2026-12-07 ("Review has multiple aggregate ratings").
+  const reviewSchema = hasReviews
+    ? {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "@id": `https://${BUSINESS.domain}/#business`,
+        name: BUSINESS.name,
+        url: `https://${BUSINESS.domain}`,
+        review: reviews.map((r) => ({
+          "@type": "Review",
+          reviewRating: {
+            "@type": "Rating",
+            ratingValue: r.rating,
+            bestRating: 5,
+          },
+          author: { "@type": "Person", name: r.name },
+          reviewBody: r.text,
+        })),
+      }
+    : null;
 
   return (
     <div className="bg-zinc-950 py-20">

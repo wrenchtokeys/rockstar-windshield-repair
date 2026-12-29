@@ -9,7 +9,7 @@ export default async function JsonLd() {
     "@id": `https://${BUSINESS.domain}/#business`,
     name: BUSINESS.name,
     description:
-      "Professional mobile windshield chip and crack repair in Little Rock, AR and Central Arkansas. Same-day service, insurance approved, 3-year warranty. We come to you.",
+      "Professional mobile windshield chip and crack repair in Little Rock, AR and Central Arkansas. Same-day service, 3-year warranty. We come to you.",
     telephone: BUSINESS.phone,
     email: BUSINESS.email,
     url: `https://${BUSINESS.domain}`,
@@ -126,87 +126,10 @@ export default async function JsonLd() {
     ].filter(Boolean),
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Does insurance cover windshield repair?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes! Most insurance policies cover windshield repair with zero deductible. We handle all the insurance paperwork for you. In most cases, you pay nothing out of pocket.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How long does a windshield repair take?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Most windshield chip and crack repairs take 15-30 minutes. We come to your location, so there's no wait time at a shop.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can you fix a long crack in my windshield?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "We can repair cracks from 4 up to 18 inches long for a flat $125. If the crack is longer or in the driver's direct line of sight, we'll recommend a full replacement and can refer you to a trusted partner.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How much does windshield repair cost?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Chip repairs are $65–$85 depending on travel distance. Crack repairs (4–18 inches) are a flat $125. With comprehensive insurance, most repairs are $0 out of pocket — we handle the paperwork. Qualifying fleets get volume pricing from $50 down to $25 per repair.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you come to my location?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes! We're a fully mobile service. We come to your home, office, or wherever you are in the Little Rock, AR metro area and Central Arkansas.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you work on fleet vehicles and commercial trucks?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "It's our specialty — most of our work is trucking companies and commercial fleets. Volume pricing runs from $50 down to $25 per repair, routine lot checks are free (you only pay for repairs we make), and we take after-hours emergency calls, especially for established fleets. Fleet accounts always get priority scheduling.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you offer a warranty on repairs?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Every repair comes with a 3-year warranty. And if your windshield ever needs a full replacement anyway, we deduct the full cost of your original repair from the price of a new windshield through our replacement partner — so you never lose what you paid.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "What areas do you serve?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "We serve Little Rock, North Little Rock, East End, Sheridan, Benton, Bryant, Jacksonville, Cabot, Sherwood, Maumelle, Hot Springs, and surrounding Central Arkansas communities.",
-        },
-      },
-    ],
-  };
-
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusiness) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-    </>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusiness) }}
+    />
   );
 }

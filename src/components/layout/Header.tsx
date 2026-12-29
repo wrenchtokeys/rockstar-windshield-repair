@@ -27,7 +27,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden items-center gap-6 lg:flex">
+          <nav className="hidden items-center gap-6 xl:flex">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
@@ -40,7 +40,7 @@ export default function Header() {
           </nav>
 
           {/* Desktop CTAs */}
-          <div className="hidden items-center gap-3 lg:flex">
+          <div className="hidden items-center gap-3 xl:flex">
             <a
               href={BUSINESS.phoneHref}
               className="flex items-center gap-2 border-2 border-blue-600 px-4 py-2 text-sm font-bold uppercase tracking-widest text-blue-500 transition-colors hover:bg-blue-600 hover:text-white btn-angular"
@@ -59,7 +59,7 @@ export default function Header() {
           {/* Mobile Hamburger */}
           <button
             onClick={() => setMenuOpen(true)}
-            className="p-2 text-zinc-400 hover:text-white lg:hidden"
+            className="p-2 text-zinc-400 hover:text-white xl:hidden"
             aria-label="Open menu"
           >
             <Menu className="h-6 w-6" />

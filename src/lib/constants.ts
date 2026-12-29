@@ -85,7 +85,7 @@ export const SERVICE_CITIES = [
   {
     name: "Hot Springs",
     description:
-      "We extend our mobile service to Hot Springs and Garland County for windshield repair and replacement needs.",
+      "We extend our mobile service to Hot Springs and Garland County for windshield chip and crack repair.",
   },
 ] as const;
 
@@ -103,6 +103,7 @@ export const PRICING = {
 
 export const NAV_LINKS = [
   { label: "Services", href: "/services" },
+  { label: "Fleets", href: "/fleet-windshield-repair" },
   { label: "Our Work", href: "/gallery" },
   { label: "Reviews", href: "/reviews" },
   { label: "Service Area", href: "/service-area" },
